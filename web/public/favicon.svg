@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <title>elePHPolio</title>
+    <ellipse cx="15" cy="27" rx="13" ry="16" fill="#6ea0f0"/>
+    <ellipse cx="49" cy="27" rx="13" ry="16" fill="#6ea0f0"/>
+    <circle cx="32" cy="27" r="15" fill="#1f5fbf"/>
+    <path d="M32 36 V49 Q32 57 40 56" fill="none" stroke="#1f5fbf" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="26" cy="25" r="2" fill="#fff"/>
+    <circle cx="38" cy="25" r="2" fill="#fff"/>
+</svg>

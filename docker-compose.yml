@@ -1,0 +1,32 @@
+name: elephpolio-spa
+
+services:
+  api:
+    build: ./api
+    ports:
+      - "127.0.0.1:8091:8000"
+    environment:
+      DB_HOST: db
+      DB_PORT: 5432
+      DB_NAME: elepholio_spa
+      DB_USER: elephpolio
+      DB_PASSWORD: elephpolio
+    volumes:
+      - ./api:/app
+    depends_on:
+      - db
+
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: elepholio_spa
+      POSTGRES_USER: elephpolio
+      POSTGRES_PASSWORD: elephpolio
+    ports:
+      - "127.0.0.1:5441:5432"
+    volumes:
+      - dados_postgres:/var/lib/postgresql/data
+      - ./database/schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+
+volumes:
+  dados_postgres:
